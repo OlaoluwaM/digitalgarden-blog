@@ -60,7 +60,7 @@ function setId(
   id: string | undefined
 ) {
   if (id === undefined) return;
-  ctx.setProperty(node, "data", dataWithId(node, id));
+  ctx.setField(node, "data", dataWithId(node, id));
 }
 
 function withId(paragraph: Paragraph, id: string | undefined): Paragraph {
