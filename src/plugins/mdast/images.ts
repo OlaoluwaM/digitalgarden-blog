@@ -25,6 +25,6 @@ export const mkmdastDigitalGardenImagesPlugin = (imageDirectory: string) =>
         notePath: fileURLToPath(ctx.fileURL),
       });
 
-      ctx.setProperty(node, "url", resolvedImageUrl);
+      ctx.setField(node, "url", resolvedImageUrl);
     },
   });
