@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":" Posts/Be deliberate.md","dg-permalink":"/posts/be-deliberate","permalink":"/posts/be-deliberate/","title":"Be deliberate","tags":["non-technical","self-development"],"dg-note-properties":{"title":"Be deliberate","description":"Be deliberate","tags":["non-technical","self-development"],"published":"2026-03-20T15:42","last_updated":"2026-10-09T14:36"}}
+{"dg-publish":true,"dg-path":" Posts/Be deliberate.md","dg-permalink":"/posts/be-deliberate","permalink":"/posts/be-deliberate/","title":"Be deliberate","tags":["non-technical"],"dg-note-properties":{"title":"Be deliberate","description":"Be deliberate","tags":["non-technical"],"published":"2026-03-20T15:42","last_updated":"2026-10-09T14:36"}}
 ---
 
 
