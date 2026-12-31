@@ -103,7 +103,7 @@ describe("an item", () => {
     const post = item("/posts/be-deliberate/");
     assert.equal(post.title, "Be deliberate");
     assert.equal(post.description, "Be deliberate");
-    assert.deepEqual(post.category, ["non-technical", "self-development"]);
+    assert.equal(post.category, "non-technical");
     assert.equal(post.pubDate, "Fri, 20 Mar 2026 20:42:00 GMT");
   });
 

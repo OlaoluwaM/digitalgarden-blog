@@ -35,6 +35,20 @@ export function lucideFont(): ArrayBuffer {
     "lucide-static/font/lucide.ttf"
   );
   const file = readFileSync(path);
+
+  // opentype.js can't read the ligatures in Lucide 1.90.0's GSUB table.
+  // We look up each glyph by name, so we don't need substitutions. Give
+  // that table an unknown tag in memory so the parser skips only it.
+  // The TrueType directory has a 12-byte header and 16-byte records.
+  const tableCount = file.readUInt16BE(4);
+  for (let i = 0; i < tableCount; i++) {
+    const offset = 12 + i * 16;
+    if (file.toString("latin1", offset, offset + 4) === "GSUB") {
+      file.write("skip", offset);
+      break;
+    }
+  }
+
   return file.buffer.slice(file.byteOffset, file.byteOffset + file.byteLength);
 }
 
